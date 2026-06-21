@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url("images\ \(1\).jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+
+    background: rgba(255,255,255,0.88);
+
+    backdrop-filter: blur(20px);
+
+    border-radius: 30px;
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,0.3);
+
+    padding: 40px;
+}
+
+h1 {
+    color: #d6336c;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 18px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: rgba(255,255,255,0.8);
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,0.1);
+
+    font-size: 16px;
+}
+
+textarea {
+    height: 220px;
+}
+
+button {
+    background: linear-gradient(
+        45deg,
+        #ff4d6d,
+        #ff758c
+    );
+
+    padding: 16px 40px;
+
+    border-radius: 30px;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+    0 10px 25px rgba(255,77,109,0.4);
+}
+
+#message {
+    color: green;
+    margin-top: 15px;
+}
+
+.anonymous {
+    display: block;
+    margin-top: 10px;
+    color: #555;
+    font-size: 16px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    color: #ff4d6d;
+    pointer-events: none;
+    z-index: 999;
+    animation: float 6s linear forwards;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(100vh);
+    }
+
+    to {
+        transform: translateY(-100px);
+    }
+}
+
+.quote {
+    font-style: italic;
+    color: #666;
+    margin: 20px 0;
+    font-size: 18px;
+}
